@@ -10,20 +10,20 @@ allowBuilds:
   esbuild: true
 
 catalog:
-  '@react-spring/web': '^9.5.5'
+  '@react-spring/web': ^10.1.2
   '@tailwindcss/postcss': '^4.3.5'
   '@tailwindcss/vite': '^4.3.5'
-  '@types/react': '^18.3.18'
-  '@types/react-dom': '^18.3.5'
-  '@vercel/analytics': '^1.4.1'
-  '@vitejs/plugin-react': '^4.3.4'
-  'lucide-react': '^0.474.0'
-  'oxfmt': '0.79.0'
-  'oxlint': '1.94.0'
-  'react': '^18.3.1'
-  'react-dom': '^18.3.1'
+  '@types/react': ^19.3.4
+  '@types/react-dom': ^19.3.0
+  '@vercel/analytics': ^2.0.1
+  '@vitejs/plugin-react': ^6.4.0
+  'lucide-react': ^1.95.0
+  'oxfmt': 0.84.0
+  'oxlint': 1.99.0
+  'react': ^19.3.1
+  'react-dom': ^19.3.1
   'react-tinder-card': '^1.6.4'
   'tailwindcss': '^4.3.5'
-  'typescript': '~5.6.2'
-  'vite': '^6.0.5'
-  'vite-plugin-pwa': '^0.21.1'
+  'typescript': ~7.1.2
+  'vite': ^8.4.5
+  'vite-plugin-pwa': ^2.0.0
